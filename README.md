@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://andreszambrano-port.vercel.app/"><img src="https://img.shields.io/badge/Portafolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portafolio"/></a>
-  <a href="https://www.linkedin.com/in/andr%C3%A9s-zambrano-a338b4305"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/andres-zambrano-dev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://andreszambrano-port.vercel.app/CV_Andres_Zambrano_ES.pdf"><img src="https://img.shields.io/badge/CV-PDF-E34F26?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV"/></a>
   <img src="https://img.shields.io/badge/Pasto,_Colombia-UTC--5-2E7D32?style=for-the-badge" alt="Ubicación"/>
 </p>
@@ -58,4 +58,4 @@
 
 ## 📫 Contacto
 
-¿Tienes una vacante o un proyecto? Escríbeme por [LinkedIn](https://www.linkedin.com/in/andr%C3%A9s-zambrano-a338b4305) o desde mi [portafolio](https://andreszambrano-port.vercel.app/contacts).
+¿Tienes una vacante o un proyecto? Escríbeme por [LinkedIn](https://www.linkedin.com/in/andres-zambrano-dev) o desde mi [portafolio](https://andreszambrano-port.vercel.app/contacts).
